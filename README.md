@@ -207,14 +207,6 @@ Excel Dashboard with KPI Analysis and Healthcare Insights
 
 ---
 
-# 👀 Profile Visitors
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Liaqat0123&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-</p>
-
----
-
 # 💬 Personal Motto
 
 > **"Turning Raw Data Into Actionable Insights."**
