@@ -1,7 +1,6 @@
 <img width="2064" height="512" alt="Banner" src="https://github.com/user-attachments/assets/793e5343-02c7-45ad-ab0f-fad06568a780" />
-<div align="center">
+<div align="center"><img width="2064" height="512" alt="Banner" src="https://github.com/user-attachments/assets/5ac73085-45e7-4584-a0e3-2e50e725679e" />
 
-<img src="Banner.png" width="100%" alt="Muhammad Liaqat Banner"/>
 
 # Hi, I'm Muhammad Liaqat 👋
 
