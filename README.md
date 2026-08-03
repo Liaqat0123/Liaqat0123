@@ -23,7 +23,7 @@ My current focus is on developing professional analytics software, improving my 
 
 ---
 
-# 🚀 Featured Project
+# 🚀 Flagship Project
 
 ## 📊 DataNova — Professional Desktop Data Analysis Platform
 
@@ -164,6 +164,14 @@ Excel Dashboard with KPI Analysis and Healthcare Insights
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+</p>
+
+---
+
+# 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Liaqat0123&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 </p>
 
 ---
