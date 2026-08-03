@@ -1,11 +1,14 @@
-<img width="2064" height="512" alt="Banner" src="https://github.com/user-attachments/assets/506033c5-b60f-48c5-8a32-ca6a8731a422" />
 <div align="center">
+
+<img src="Banner.png" width="100%" alt="Muhammad Liaqat Banner"/>
 
 # Hi, I'm Muhammad Liaqat 👋
 
-### Data Analyst | Python Developer | Business Intelligence Enthusiast
+### Data Analyst • Python Developer • Business Intelligence Enthusiast • Creator of DataNova
 
-<img src="Banner.png" width="100%"/>
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&center=true&vCenter=true&width=850&lines=Turning+Raw+Data+Into+Actionable+Insights;Building+Professional+Data+Analytics+Solutions;Python+Developer;Business+Intelligence+Enthusiast;Always+Learning+Something+New" />
+</p>
 
 </div>
 
@@ -13,13 +16,11 @@
 
 # 👨‍💻 About Me
 
-I am passionate about transforming raw data into meaningful business insights.
+I am an aspiring **Data Analyst** and **Python Developer** passionate about transforming raw datasets into meaningful business insights.
 
-My primary interests include Data Analytics, Business Intelligence, Python Desktop Applications, Data Visualization, Dashboard Development, and Business Reporting.
+I enjoy building practical desktop applications, interactive dashboards, automation tools, and business intelligence solutions that solve real-world problems.
 
-I enjoy building practical software that solves real-world business problems through clean user experiences and data-driven decision making.
-
-Currently, I am expanding my expertise in Python, SQL, Power BI, Excel, and modern data analysis workflows while continuously developing portfolio projects.
+My current focus is on developing professional analytics software, improving my Python expertise, and continuously expanding my knowledge of modern data analytics technologies.
 
 ---
 
@@ -27,26 +28,26 @@ Currently, I am expanding my expertise in Python, SQL, Power BI, Excel, and mode
 
 ## 📊 DataNova — Professional Desktop Data Analysis Platform
 
-A modern desktop application designed for complete data analysis workflows.
+A privacy-first desktop application that simplifies the complete data analysis workflow from raw datasets to actionable business insights.
 
-### Key Features
+### Highlights
 
-- CSV & Excel Import
-- Data Profiling
-- Data Quality Analysis
-- Smart Cleaning Assistant
-- Statistical Analysis
-- Correlation Analysis
-- Trend Analysis
-- Outlier Detection
-- Date Intelligence
-- Calculated Columns
-- Auto Dashboard Generation
-- Executive PDF Reports
-- Business Templates
-- Data Visualization
-- Export to Excel, CSV, PNG & PDF
-- Light & Dark Theme
+- 📂 CSV & Excel Import
+- 📊 Dataset Profiling
+- 🧠 Data Quality Analysis
+- 🧹 Smart Cleaning Assistant
+- 📈 Statistical Analysis
+- 🔗 Correlation Analysis
+- 📉 Trend Analysis
+- 🚨 Outlier Detection
+- 📅 Date Intelligence
+- 🧮 Calculated Columns
+- 🤖 Automatic Dashboard Generation
+- 📄 Executive PDF Reports
+- 📋 Business Templates
+- 🎨 Interactive Visualizations
+- 📤 Export to Excel, CSV, PNG & PDF
+- 🌙 Light & Dark Theme
 
 🔗 Repository
 
@@ -56,30 +57,35 @@ https://github.com/Liaqat0123/DataNova
 
 # 💼 Technical Skills
 
-### Programming
+### 🐍 Programming
 
 - Python
 
-### Data Analytics
+### 📊 Data Analytics
 
-- Excel
+- Microsoft Excel
 - Power BI
 - Pandas
 - NumPy
 
-### Visualization
+### 📈 Data Visualization
 
 - Matplotlib
 - Dashboard Design
+- Business Reporting
 
-### Database
+### 🗄 Database
 
-- SQL (Learning)
+- SQL *(Currently Learning)*
 
-### Version Control
+### 🛠 Development Tools
 
 - Git
 - GitHub
+- VS Code
+- Tkinter
+- ReportLab
+- OpenPyXL
 
 ---
 
@@ -87,61 +93,87 @@ https://github.com/Liaqat0123/DataNova
 
 - Advanced Python
 - SQL
-- Data Analytics
 - Machine Learning Fundamentals
 - Business Intelligence
+- Data Engineering Basics
 - Software Development Best Practices
 
 ---
 
 # 🎯 Career Objective
 
-My goal is to build professional software and analytics solutions that help organizations make better business decisions through data.
+My goal is to build innovative software and analytics solutions that help organizations make smarter, data-driven decisions.
 
-I am actively looking for opportunities where I can apply my analytical thinking, continuously improve my technical skills, and contribute to impactful projects.
+I am actively seeking opportunities where I can contribute as a Data Analyst or Python Developer while continuously learning and building impactful products.
 
 ---
 
 # 📂 Featured Repositories
 
-⭐ DataNova
+## 📊 DataNova
 
 Professional Desktop Data Analysis Platform
 
-⭐ Mobile Sales Dashboard
+## 📈 Mobile Sales Dashboard
 
-Interactive Power BI Dashboard
+Interactive Business Intelligence Dashboard built with Power BI
 
-⭐ Hospital Emergency Room Dashboard
+## 🏥 Hospital Emergency Room Dashboard
 
-Excel Dashboard with KPI Analysis
+Excel Dashboard with KPI Analysis and Healthcare Insights
 
-More projects coming soon...
+*More exciting projects coming soon...*
 
 ---
 
-# 📈 GitHub Stats
+# 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Liaqat0123&show_icons=true&theme=tokyonight)
+<p align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Liaqat0123&layout=compact&theme=tokyonight)
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Liaqat0123&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Liaqat0123&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Liaqat0123&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Achievements
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Liaqat0123&theme=tokyonight&no-frame=true&margin-w=15"/>
+
+</p>
 
 ---
 
 # 🤝 Let's Connect
 
-💼 LinkedIn
+<p align="left">
 
-https://www.linkedin.com/in/muhammad-liaqat-a4b6633bb
+<a href="https://www.linkedin.com/in/muhammad-liaqat-a4b6633bb">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-💻 GitHub
+<a href="https://github.com/Liaqat0123">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-https://github.com/Liaqat0123
+</p>
+
+---
+
+# 💬 Personal Motto
+
+> **"Turning Raw Data Into Actionable Insights."**
 
 ---
 
-# 💬 Quote
-
-> "Turning Raw Data Into Actionable Insights."
-
----
+⭐ **Thanks for visiting my GitHub profile!**
