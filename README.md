@@ -143,14 +143,13 @@ Excel Dashboard with KPI Analysis and Healthcare Insights
 
 ---
 
-# 🏆 GitHub Achievements
+# 🏆 Highlights
 
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Liaqat0123&theme=tokyonight&no-frame=true&margin-w=15"/>
-
-</p>
-
+- 🚀 Creator of DataNova – Desktop Data Analysis Platform
+- 📊 Data Analytics & Business Intelligence Projects
+- 🐍 Python Desktop Application Development
+- 📈 Dashboard Design & Data Visualization
+- 🌱 Continuously Learning and Building Real-World Projects
 ---
 
 # 🤝 Let's Connect
