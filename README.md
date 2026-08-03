@@ -1,3 +1,4 @@
+<img width="2064" height="512" alt="Banner" src="https://github.com/user-attachments/assets/793e5343-02c7-45ad-ab0f-fad06568a780" />
 <div align="center">
 
 <img src="Banner.png" width="100%" alt="Muhammad Liaqat Banner"/>
