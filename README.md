@@ -177,7 +177,7 @@ Interactive Power BI Dashboard
 Business Dashboard using Microsoft Excel
 🔗 https://github.com/Liaqat0123/excel-sales-dashboard-project
 
-*More exciting projects coming soon...*
+*More exciting projects are coming soon...*
 
 ---
 
