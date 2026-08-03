@@ -148,37 +148,36 @@ I am actively seeking opportunities where I can contribute as a Data Analyst or 
 
 # 📂 Featured Repositories
 
-## 📊 DataNova
+## 🚀 DataNova
 
 Professional Desktop Data Analysis Platform
 
-## 📈 Mobile Sales Dashboard
-
-Interactive Business Intelligence Dashboard built with Power BI
-
-## 🏥 Hospital Emergency Room Dashboard
-
-Excel Dashboard with KPI Analysis and Healthcare Insights
-
-*More exciting projects coming soon...*
+🔗 https://github.com/Liaqat0123/DataNova
 
 ---
 
-# 📈 GitHub Statistics
+## 🏥 Hospital Emergency Room Dashboard
 
-<p align="center">
+Interactive Excel Dashboard
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Liaqat0123&show_icons=true&theme=tokyonight&hide_border=true"/>
+🔗 https://github.com/Liaqat0123/Hospital-Emergency-Room-Dashboard-Excel
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Liaqat0123&layout=compact&theme=tokyonight&hide_border=true"/>
+---
 
-</p>
+## 📱 Mobile Sales Dashboard
 
-<p align="center">
+Interactive Power BI Dashboard
 
-<img src="https://streak-stats.demolab.com?user=Liaqat0123&theme=tokyonight&hide_border=true"/>
+🔗 https://github.com/Liaqat0123/powerbi-mobile-sales-dashboard
 
-</p>
+---
+
+## 📈 Excel Sales Dashboard
+
+Business Dashboard using Microsoft Excel
+🔗 https://github.com/Liaqat0123/excel-sales-dashboard-project
+
+*More exciting projects coming soon...*
 
 ---
 
