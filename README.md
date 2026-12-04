@@ -1,11 +1,7 @@
 <p align="center"> <img src="assets/github-banner.png" alt="Muhammad Liaqat - AI and Machine Learning" width="100%"/> </p>
 
 <p align="center">
-  <img
-    src=""
-    alt="Muhammad Liaqat - AI and Machine Learning"
-    width="100%"
-  />
+  <img src="./github-banner.png" width="100%" alt="Muhammad Liaqat AI Banner">
 </p>
 
 <h1 align="center">Hi, I'm Muhammad Liaqat 👋</h1>
