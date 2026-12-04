@@ -1,150 +1,102 @@
-# Hi, I'm Muhammad Liaqat 👋
+&#x20;\<p align="center">   \<img src="assets/github-banner.png" alt="Muhammad Liaqat - AI and Machine Learning" width="100%"/> \</p>
 
-### AI & Machine Learning Enthusiast • Computer Science Student • Python Developer • Data Science
+\<p align="center">   \<a href="[https://readme-typing-svg.demolab.com/demo/](https://readme-typing-svg.demolab.com/demo/)">     \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22B8F0&center=true&vCenter=true&width=850&lines=AI+%26+Machine+Learning+Enthusiast;Computer+Science+Student;Python+Developer;Data+Science+Enthusiast;Exploring+NLP+%26+LLM-based+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=22B8F0\&center=true\&vCenter=true\&width=850\&lines=AI+%26+Machine+Learning+Enthusiast;Computer+Science+Student;Python+Developer;Data+Science+Enthusiast;Exploring+NLP+%26+LLM-based+Applications)" alt="Typing SVG"/>   \</a> \</p>
 
----
+\<h1 align="center">Hi, I'm Muhammad Liaqat 👋\</h1>
 
-# 👨‍💻 About Me
+\<p align="center">   \<b>Artificial Intelligence • Machine Learning • Data Science • Python\</b> \</p>
 
-I am a BS Computer Science student at **The Islamia University of Bahawalpur, Pakistan**, with a strong interest in Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, and Data Science.
-
-I enjoy developing Python-based applications, exploring machine-learning techniques, and building intelligent solutions to address real-world problems.
-
-My current focus is on strengthening my AI/ML foundations, developing practical projects, and exploring how intelligent technologies can be applied to education, data analysis, and software applications.
+\<p align="center">   \<a href="[https://github.com/Liaqat0123](https://github.com/Liaqat0123)">\<img src="[https://img.shields.io/badge/GitHub-Liaqat0123-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Liaqat0123-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>\</a>   \<a href="[https://linkedin.com/in/muhammad-liaqat-a4b6633bb](https://linkedin.com/in/muhammad-liaqat-a4b6633bb)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>\</a>   \<a href="mailto\:liaqatcsiub\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>\</a> \</p>
 
 ---
 
-# 💻 Tech Stack
+## 👨‍💻 About Me
 
-### 🐍 Programming Languages
-- Python
-- SQL
+I am a **BS Computer Science student at The Islamia University of Bahawalpur, Pakistan**, interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, and Data Science.
 
-### 🤖 AI & Machine Learning
-- Machine Learning Fundamentals
-- Supervised Learning
-- Classification
-- Model Evaluation
-- Scikit-learn
+I enjoy building Python-based projects, experimenting with machine-learning techniques, and applying computing concepts to practical problems. I am continuously developing my technical skills and exploring intelligent applications.
 
-### 🧠 Natural Language Processing
-- Text Classification
-- TF-IDF
-- NLP Fundamentals
-
-### 📊 Data Science & Analysis
-- Pandas
-- NumPy
-- Data Cleaning & Preprocessing
-- Exploratory Data Analysis (EDA)
-
-### 📈 Data Visualization
-- Matplotlib
-- Seaborn
-- Power BI
-- Microsoft Excel
-
-### 🛠 Development Tools
-- Git
-- GitHub
-- VS Code
-- Jupyter Notebook
-- Google Colab
+- 🎓 **Degree:** BS Computer Science
+- 🏫 **University:** The Islamia University of Bahawalpur, Pakistan
+- 📊 **CGPA:** 3.55/4.00
+- 📅 **Expected Graduation:** June 2027
+- 🔬 **Interests:** AI, Machine Learning, NLP, Deep Learning, Data Science
 
 ---
 
-# 🚀 Current Focus
+## 🧰 Tech Stack
 
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Deep Learning Fundamentals
-- 💬 Natural Language Processing
-- 📊 Data Science & Statistical Analysis
-- 🐍 Python-based Intelligent Applications
-- 🔍 Exploring LLM-based Applications
-- 🎓 Developing CareerMind AI — Final Year Project
+### Programming
+
+\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="SQL"/> \</p>
+
+### AI, Machine Learning & NLP
+
+\<p>   \<img src="[https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=F7931E](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge\&logo=scikitlearn\&logoColor=F7931E)" alt="Machine Learning"/>   \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>   \<img src="[https://img.shields.io/badge/NLP-5B4BBD?style=for-the-badge](https://img.shields.io/badge/NLP-5B4BBD?style=for-the-badge)" alt="NLP"/>   \<img src="[https://img.shields.io/badge/TF--IDF-34495E?style=for-the-badge](https://img.shields.io/badge/TF--IDF-34495E?style=for-the-badge)" alt="TF-IDF"/> \</p>
+
+### Data Science & Visualization
+
+\<p>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/>   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)" alt="Matplotlib"/>   \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)" alt="Seaborn"/>   \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" alt="Power BI"/>   \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" alt="Excel"/> \</p>
+
+### Tools
+
+\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"/>   \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" alt="Jupyter"/>   \<img src="[https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=black)" alt="Google Colab"/> \</p>
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## 🎓 CareerMind AI — AI-Based Career Guidance System
+### 1. CareerMind AI — AI-Based Career Guidance System
 
 **Final Year Project (FYP) | Officially Approved | In Progress**
 
-Developing an AI-based career guidance platform for Pakistani Intermediate students. The system aims to analyze students' academic performance, subject-wise marks, interests, and preferences to recommend suitable academic and career paths. It is designed to incorporate Machine Learning, NLP, and LLM-based conversational guidance.
+Developing an AI-based career guidance platform for Pakistani Intermediate students. The system aims to analyze students' academic performance, subject-wise marks, interests, and preferences to recommend suitable academic and career paths. It is planned to incorporate Machine Learning, NLP, and LLM-based conversational guidance.
 
-### Key Objectives
-- 🎯 Personalized Academic & Career Recommendations
-- 📚 Student Academic Performance Analysis
-- 🧠 Interest and Preference Understanding
-- 🤖 Machine Learning-Based Recommendations
-- 💬 Intelligent Conversational Career Guidance
+**Planned technologies:** Python, Machine Learning, NLP, LLMs
 
-**Planned Technologies:** Python, Machine Learning, NLP, LLMs
+> This project is currently under development. A dedicated repository will be added when the implementation is ready.
 
-*The project is currently under development. Its dedicated repository will be added when the implementation is ready.*
+### 2. AI-Powered SMS Spam & Scam Detector
 
----
-
-## 📩 AI-Powered SMS Spam & Scam Detector
-
-An NLP-based machine-learning system designed to classify SMS messages as legitimate or spam/scam. Uses TF-IDF feature extraction and compares Multinomial Naive Bayes and Logistic Regression models.
-
-### Key Features
-- Text Preprocessing
-- TF-IDF Feature Extraction
-- Machine Learning Classification
-- Model Performance Evaluation
-- Confusion Matrix and F1-score Analysis
+An NLP-based machine-learning project that classifies SMS messages as legitimate or spam/scam using TF-IDF feature extraction. The project compares Multinomial Naive Bayes and Logistic Regression and uses standard classification metrics for evaluation.
 
 **Technologies:** Python, Scikit-learn, NLP, TF-IDF
 
----
+### 3. DataNova — Desktop Data Analysis Platform
 
-## 📊 DataNova — Desktop Data Analysis Platform
-
-An end-to-end desktop data analytics project designed to simplify working with CSV and Excel datasets through data processing, exploratory analysis, and visual reporting.
-
-### Key Features
-- CSV & Excel Data Import
-- Dataset Cleaning and Processing
-- Exploratory Data Analysis
-- Data Quality Analysis
-- Statistical and Correlation Analysis
-- Interactive Visualizations
-- Analytical Reporting
+A desktop-oriented data analytics project for importing, cleaning, and processing CSV and Excel datasets, with a focus on exploratory analysis and useful visual reporting.
 
 **Technologies:** Python, SQL, Data Analysis, Visualization
 
-🔗 **Repository:** [DataNova](https://github.com/Liaqat0123/DataNova)
+🔗 [View DataNova Repository](https://github.com/Liaqat0123/DataNova)
+
+### 4. Hospital Emergency Room Dashboard
+
+An interactive Excel dashboard designed to explore patient flow, waiting times, and key hospital operational indicators using PivotTables, formulas, and charts.
+
+**Technologies:** Microsoft Excel, PivotTables, Data Visualization
+
+🔗 [View Hospital ER Dashboard](https://github.com/Liaqat0123/Hospital-Emergency-Room-Dashboard-Excel)
 
 ---
 
-## 🏥 Hospital Emergency Room Dashboard
+## 💼 Practical Experience
 
-An interactive Microsoft Excel dashboard designed to analyze hospital emergency-room operations, including patient flow, waiting times, and key operational indicators.
+**Data Analytics Intern — DevelopersHub Corporation**
 
-**Technologies:** Microsoft Excel, PivotTables, Advanced Formulas, Data Visualization
-
-🔗 **Repository:** [Hospital Emergency Room Dashboard](https://github.com/Liaqat0123/Hospital-Emergency-Room-Dashboard-Excel)
-
----
-
-# 💼 Practical Experience
-
-### 📊 Data Analytics Intern — DevelopersHub Corporation
 - Worked on data cleaning, preprocessing, and exploratory data analysis.
-- Applied Python, SQL, and Excel to practical analytics tasks.
-- Developed interactive Power BI dashboards.
+- Used Python, SQL, Excel, and Power BI in practical analytics tasks.
+- Developed interactive dashboard-based reports.
 
-### 🐍 Data Analyst Intern — CodeAlpha
-- Completed practical data analysis projects using Python.
+**Data Analyst Intern — CodeAlpha**
+
+- Completed practical data analysis tasks using Python.
 - Worked on data collection, web scraping, and exploratory analysis.
 - Applied NLP techniques in a sentiment analysis project.
 
 ---
 
-# 🏆 Certifications & Training
+## 📜 Certifications & Training
 
 - Microsoft Certified: Azure AI Fundamentals
 - Machine Learning, Deep Learning & Artificial Intelligence — NAVTTC / PMYSDP
@@ -153,75 +105,26 @@ An interactive Microsoft Excel dashboard designed to analyze hospital emergency-
 
 ---
 
-# 🌱 Currently Learning
+## 🎯 Current Focus
 
-- Machine Learning Algorithms
-- Deep Learning Concepts
-- Natural Language Processing
-- Large Language Model Applications
-- Data Science Workflows
-- Software Development Best Practices
-
----
-
-# 🎯 Career Objective
-
-My goal is to pursue advanced studies and research in Artificial Intelligence, Machine Learning, and Data Science while developing intelligent applications that solve meaningful real-world problems.
-
-I aim to continuously strengthen my computing and research skills and contribute to innovative AI-driven technologies.
+- Strengthening foundations in Artificial Intelligence and Machine Learning
+- Learning Deep Learning concepts and workflows
+- Exploring Natural Language Processing and LLM-based applications
+- Practising data science, preprocessing, and model evaluation
+- Developing CareerMind AI as my Final Year Project
 
 ---
 
-# 📂 Featured Repositories
+## 📊 GitHub Stats
 
-## 🤖 AI-Powered SMS Spam & Scam Detector
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Liaqat0123&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Liaqat0123\&show_icons=true\&hide_border=true\&theme=tokyonight\&rank_icon=github)" alt="Muhammad Liaqat's GitHub stats"/>   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Liaqat0123&layout=compact&hide_border=true&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Liaqat0123\&layout=compact\&hide_border=true\&theme=tokyonight)" alt="Top languages"/> \</p>
 
-NLP-based SMS classification using Machine Learning.
-
-🔗 [View Repository](https://github.com/Liaqat0123)
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Liaqat0123&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Liaqat0123\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/> \</p>
 
 ---
 
-## 🚀 DataNova
+## 🤝 Let's Connect
 
-Desktop Data Analysis Platform.
+\<p align="center">   \<a href="[https://github.com/Liaqat0123](https://github.com/Liaqat0123)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>   \<a href="[https://linkedin.com/in/muhammad-liaqat-a4b6633bb](https://linkedin.com/in/muhammad-liaqat-a4b6633bb)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>\</a>   \<a href="[https://liaqat-portfolio.netlify.app](https://liaqat-portfolio.netlify.app)">\<img src="[https://img.shields.io/badge/Portfolio-6C4AB6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-6C4AB6?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>\</a>   \<a href="mailto\:liaqatcsiub\@gmail.com">\<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>\</a> \</p>
 
-🔗 [View Repository](https://github.com/Liaqat0123/DataNova)
-
----
-
-## 🏥 Hospital Emergency Room Dashboard
-
-Interactive Excel Healthcare Dashboard.
-
-🔗 [View Repository](https://github.com/Liaqat0123/Hospital-Emergency-Room-Dashboard-Excel)
-
----
-
-# 🏆 Highlights
-
-- 🎓 BS Computer Science Student — CGPA 3.55/4.00
-- 🤖 Developing CareerMind AI as Final Year Project
-- 🧠 AI, Machine Learning & NLP Project Experience
-- 📊 Data Science and Analytics Projects
-- 🐍 Python-Based Application Development
-- 🌱 Continuously Learning and Exploring Intelligent Technologies
-
----
-
-# 🤝 Let's Connect
-
-- **GitHub:** [Liaqat0123](https://github.com/Liaqat0123)
-- **LinkedIn:** [Muhammad Liaqat](https://linkedin.com/in/muhammad-liaqat-a4b6633bb)
-- **Portfolio:** [liaqat-portfolio.netlify.app](https://liaqat-portfolio.netlify.app)
-- **Email:** [liaqatcsiub@gmail.com](mailto:liaqatcsiub@gmail.com)
-
----
-
-# 💬 Personal Motto
-
-> "Learning, Building, and Exploring Intelligent Solutions Through AI."
-
----
-
-⭐ Thanks for visiting my GitHub profile!
+\<p align="center">   \<i>"Learning, Building, and Exploring Intelligent Solutions Through AI."\</i> \</p>
