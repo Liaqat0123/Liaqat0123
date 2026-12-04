@@ -1,7 +1,11 @@
 <p align="center"> <img src="assets/github-banner.png" alt="Muhammad Liaqat - AI and Machine Learning" width="100%"/> </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=22B8F0&center=true&vCenter=true&width=850&lines=AI+%26+Machine+Learning+Enthusiast;Computer+Science+Student;Python+Developer;Data+Science+Enthusiast;Exploring+NLP+%26+LLM-based+Applications" alt="Typing SVG"/>
+  <img
+    src="https://raw.githubusercontent.com/Liaqat0123/Liaqat0123/main/assets/github-banner.png"
+    alt="Muhammad Liaqat - AI and Machine Learning"
+    width="100%"
+  />
 </p>
 
 <h1 align="center">Hi, I'm Muhammad Liaqat 👋</h1>
@@ -117,13 +121,6 @@ An interactive Excel dashboard designed to explore patient flow, waiting times, 
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=Liaqat0123&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Muhammad Liaqat's GitHub stats"/> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Liaqat0123&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/> </p>
-
-<p align="center"> <img src="https://streak-stats.demolab.com/?user=Liaqat0123&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/> </p>
-
----
 
 ## 🤝 Let's Connect
 
