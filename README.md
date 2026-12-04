@@ -1,215 +1,98 @@
-<div align="center"><img width="2064" height="512" alt="Banner" src="https://github.com/user-attachments/assets/5ac73085-45e7-4584-a0e3-2e50e725679e" />
-
-
 # Hi, I'm Muhammad Liaqat 👋
 
-### Data Analyst • Python Developer • Business Intelligence Enthusiast • Creator of DataNova
+### Computer Science Student | AI & Machine Learning | Data Science
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&center=true&vCenter=true&width=850&lines=Turning+Raw+Data+Into+Actionable+Insights;Building+Professional+Data+Analytics+Solutions;Python+Developer;Business+Intelligence+Enthusiast;Always+Learning+Something+New" />
-</p>
+I'm a BS Computer Science student at **The Islamia University of Bahawalpur, Pakistan**, with an interest in Artificial Intelligence, Machine Learning, Natural Language Processing, and Data Science.
 
-</div>
+I enjoy developing Python-based projects, exploring machine-learning techniques, and applying computational approaches to real-world problems. I am continuously learning and strengthening my technical and research skills in AI and related fields.
 
 ---
 
-# 👨‍💻 About Me
+## 🎓 Education
 
-I am an aspiring **Data Analyst** and **Python Developer** passionate about transforming raw datasets into meaningful business insights.
-
-I enjoy building practical desktop applications, interactive dashboards, automation tools, and business intelligence solutions that solve real-world problems.
-
-My current focus is on developing professional analytics software, improving my Python expertise, and continuously expanding my knowledge of modern data analytics technologies.
+**BS Computer Science**  
+The Islamia University of Bahawalpur, Pakistan  
+CGPA: 3.55/4.00 | Expected Graduation: June 2027
 
 ---
 
-# 💻 Tech Stack
+## 🚀 Featured Projects
 
-<p align="center">
+### 1. AI-Based Career Guidance System (CareerMind AI)
+**Final Year Project (FYP) | Officially Approved | In Progress**
 
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode"/>
+Developing an AI-based career guidance platform for Pakistani Intermediate students. The system aims to analyze students' academic performance, subject-wise marks, interests, and preferences to recommend suitable academic and career paths. It is designed to incorporate Machine Learning, NLP, and LLM-based conversational guidance.
 
-</p>
+**Technologies:** Python, Machine Learning, NLP, LLMs
 
-<p align="center">
+### 2. AI-Powered SMS Spam & Scam Detector
 
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+Developed an NLP-based machine-learning system to classify SMS messages as legitimate or spam/scam using TF-IDF feature extraction. Compared Multinomial Naive Bayes and Logistic Regression models and evaluated their performance using standard classification metrics.
 
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+**Technologies:** Python, NLP, TF-IDF, Scikit-learn
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+### 3. DataNova — Desktop Data Analysis Platform
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+Developing a desktop-based data analytics platform for extracting, cleaning, and processing CSV and Excel datasets. The project focuses on exploratory data analysis and generating useful visual insights from data.
 
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge"/>
+**Technologies:** Python, SQL, Data Analysis, Visualization
 
-<img src="https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge"/>
+### 4. Hospital Emergency Room Dashboard
 
-<img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge"/>
+Designed an interactive Excel dashboard to analyze patient flow, waiting times, and key hospital operational indicators using PivotTables, formulas, and charts.
 
-</p>
-
----
-
-# 🚀 Current Focus
-
-- 🚀 Building **DataNova**
-- 🐍 Advanced Python
-- 🗄 SQL
-- 📊 Data Analytics
-- 📈 Business Intelligence
-- 🤖 AI-powered Analytics Tools
-- 
----
-
-# 🚀 Flagship Project
-
-## 📊 DataNova — Professional Desktop Data Analysis Platform
-
-A privacy-first desktop application that simplifies the complete data analysis workflow from raw datasets to actionable business insights.
-
-### Highlights
-
-- 📂 CSV & Excel Import
-- 📊 Dataset Profiling
-- 🧠 Data Quality Analysis
-- 🧹 Smart Cleaning Assistant
-- 📈 Statistical Analysis
-- 🔗 Correlation Analysis
-- 📉 Trend Analysis
-- 🚨 Outlier Detection
-- 📅 Date Intelligence
-- 🧮 Calculated Columns
-- 🤖 Automatic Dashboard Generation
-- 📄 Executive PDF Reports
-- 📋 Business Templates
-- 🎨 Interactive Visualizations
-- 📤 Export to Excel, CSV, PNG & PDF
-- 🌙 Light & Dark Theme
-
-🔗 Repository
-
-https://github.com/Liaqat0123/DataNova
+**Technologies:** Microsoft Excel, PivotTables, Data Visualization
 
 ---
 
-# 💼 Technical Skills
+## 🧰 Technical Skills
 
-### 🐍 Programming
-
-- Python
-
-### 📊 Data Analytics
-
-- Microsoft Excel
-- Power BI
-- Pandas
-- NumPy
-
-### 📈 Data Visualization
-
-- Matplotlib
-- Dashboard Design
-- Business Reporting
-
-### 🗄 Database
-
-- SQL *(Currently Learning)*
-
-### 🛠 Development Tools
-
-- Git
-- GitHub
-- VS Code
-- Tkinter
-- ReportLab
-- OpenPyXL
+- **Programming:** Python, SQL
+- **Machine Learning:** Classification, model evaluation, Scikit-learn
+- **Natural Language Processing:** TF-IDF, text classification
+- **Data Science:** Data cleaning, preprocessing, exploratory data analysis (EDA)
+- **Python Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+- **Data Visualization:** Power BI, Microsoft Excel
+- **Tools:** Git, GitHub, VS Code
 
 ---
 
-# 🌱 Currently Learning
+## 💼 Experience
 
-- Advanced Python
-- SQL
-- Machine Learning Fundamentals
-- Business Intelligence
-- Data Engineering Basics
-- Software Development Best Practices
+**Data Analytics Intern — DevelopersHub Corporation**
+- Worked on data cleaning, preprocessing, exploratory data analysis, and dashboard-related tasks.
 
----
-
-# 🎯 Career Objective
-
-My goal is to build innovative software and analytics solutions that help organizations make smarter, data-driven decisions.
-
-I am actively seeking opportunities where I can contribute as a Data Analyst or Python Developer while continuously learning and building impactful products.
+**Data Analyst Intern — CodeAlpha**
+- Completed practical projects involving data collection, web scraping, exploratory data analysis, and sentiment analysis using Python.
 
 ---
 
-# 📂 Featured Repositories
+## 📜 Certifications & Training
 
-## 🚀 DataNova
-
-Professional Desktop Data Analysis Platform
-
-🔗 https://github.com/Liaqat0123/DataNova
-
----
-
-## 🏥 Hospital Emergency Room Dashboard
-
-Interactive Excel Dashboard
-
-🔗 https://github.com/Liaqat0123/Hospital-Emergency-Room-Dashboard-Excel
+- Microsoft Certified: Azure AI Fundamentals
+- Machine Learning, Deep Learning & Artificial Intelligence — NAVTTC / PMYSDP
+- Data Analytics Internship — DevelopersHub Corporation
+- Data Analyst Internship — CodeAlpha
 
 ---
 
-## 📱 Mobile Sales Dashboard
+## 🎯 Areas of Interest
 
-Interactive Power BI Dashboard
-
-🔗 https://github.com/Liaqat0123/powerbi-mobile-sales-dashboard
-
----
-
-## 📈 Excel Sales Dashboard
-
-Business Dashboard using Microsoft Excel
-🔗 https://github.com/Liaqat0123/excel-sales-dashboard-project
-
-*More exciting projects are coming soon...*
+- Artificial Intelligence
+- Machine Learning and Deep Learning
+- Natural Language Processing
+- Data Science
+- AI-powered applications and intelligent systems
 
 ---
 
-# 🏆 Highlights
+## 🤝 Connect with Me
 
-- 🚀 Creator of DataNova – Desktop Data Analysis Platform
-- 📊 Data Analytics & Business Intelligence Projects
-- 🐍 Python Desktop Application Development
-- 📈 Dashboard Design & Data Visualization
-- 🌱 Continuously Learning and Building Real-World Projects
----
-
-# 🤝 Let's Connect
-
-<p align="left">
-
-<a href="https://www.linkedin.com/in/muhammad-liaqat-a4b6633bb">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Liaqat0123">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
+- **GitHub:** https://github.com/Liaqat0123
+- **LinkedIn:** https://linkedin.com/in/muhammad-liaqat-a4b6633bb
+- **Portfolio:** https://liaqat-portfolio.netlify.app
+- **Email:** liaqatcsiub@gmail.com
 
 ---
 
-# 💬 Personal Motto
-
-> **"Turning Raw Data Into Actionable Insights."**
-
----
-
-⭐ **Thanks for visiting my GitHub profile!**
+⭐ Thanks for visiting my profile!
