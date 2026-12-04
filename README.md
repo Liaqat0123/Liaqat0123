@@ -1,5 +1,3 @@
-<p align="center"> <img src="assets/github-banner.png" alt="Muhammad Liaqat - AI and Machine Learning" width="100%"/> </p>
-
 <p align="center">
   <img src="./github-banner.png" width="100%" alt="Muhammad Liaqat AI Banner">
 </p>
