@@ -63,6 +63,7 @@ Developing an AI-based career guidance platform for Pakistani Intermediate stude
 An NLP-based machine-learning project that classifies SMS messages as legitimate or spam/scam using TF-IDF feature extraction. The project compares Multinomial Naive Bayes and Logistic Regression and uses standard classification metrics for evaluation.
 
 **Technologies:** Python, Scikit-learn, NLP, TF-IDF
+https://github.com/Liaqat0123/SMS-Spam-Detector
 
 ### 3. DataNova — Desktop Data Analysis Platform
 
