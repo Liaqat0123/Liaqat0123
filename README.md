@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/Liaqat0123/Liaqat0123/main/assets/github-banner.png"
+    src=""
     alt="Muhammad Liaqat - AI and Machine Learning"
     width="100%"
   />
